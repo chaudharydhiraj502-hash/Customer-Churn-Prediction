@@ -1,0 +1,3 @@
+Suggested LMS title: Customer Churn Prediction Pipeline
+Suggested link: Paste your public GitHub repository URL after uploading this project.
+Before submission: install requirements, download the IBM Telco CSV, run training, start the API, and capture screenshots of evaluation.json and /docs.
